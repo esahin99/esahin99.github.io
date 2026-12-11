@@ -15,9 +15,14 @@
 <meta property="og:description" content="Portfolio von Emre Sahin, Software Engineer in Konstanz: angewandtes Machine Learning, GPU-Beschleunigung und Verarbeitung großer Datenmengen.">
 <meta property="og:url" content="https://esahin99.github.io/de/">
 <meta property="og:image" content="https://esahin99.github.io/assets/photo.jpg">
-<meta name="theme-color" content="#0b1220">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-mode","dark")}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -28,6 +33,10 @@
       <button class="menu-btn" aria-expanded="false" aria-controls="nav-list" aria-label="Menu"><span></span><span></span><span></span></button>
       <ul id="nav-list"><li><a href="#about">Über mich</a></li><li><a href="#experience">Erfahrung</a></li><li><a href="#projects">Projekte</a></li><li><a href="#education">Ausbildung</a></li><li><a href="#skills">Kenntnisse</a></li><li><a href="#contact">Kontakt</a></li></ul>
     </nav>
+    <button class="theme-btn" type="button" aria-pressed="false" aria-label="Dunkler Modus" title="Dunkler Modus">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+    </button>
     <div class="lang" role="group" aria-label="Language">
       <a href="../" hreflang="en" lang="en" >EN</a>
       <a href="./" hreflang="de" lang="de" aria-current="true">DE</a>
@@ -62,7 +71,7 @@
 
   <section class="section" id="about">
     <div class="wrap">
-      <h2><span class="idx">01</span>Über mich</h2>
+      <h2>Über mich</h2>
       <p class="lead">Software Engineer (M.Sc. Computer and Information Science, Universität Konstanz) mit 2 Jahren Vollzeit-Berufserfahrung in der Industrie und rund 2 Jahren Forschungs- und Abschlussarbeit in den Bereichen Machine Learning und Verarbeitung großer Datenmengen. Bei AP Sensing ein inhaltsbasiertes Kompressionsverfahren für Sensordaten im Terabyte-Bereich entwickelt und auf der GPU beschleunigt; bei Telenity mehr als 10 Produktivsysteme für einen Telekommunikationsanbieter betreut.</p>
       <h3 class="sub">Highlights</h3>
       <ul class="stats"><li class="stat"><span class="num">35×</span><span class="lbl">schnellerer zentraler Solver durch Neuimplementierung als gebatchter GPU-Solver (PyTorch, CUDA)</span></li><li class="stat"><span class="num">−40 %</span><span class="lbl">Spitzenspeicherbedarf (80 GB → 46 GB), keine Out-of-Memory-Abstürze mehr</span></li><li class="stat"><span class="num">~1 TB</span><span class="lbl">faseroptische Sensordaten pro Tag und Gerät, für die mein Kompressionsverfahren entwickelt wurde</span></li><li class="stat"><span class="num">99,94 %</span><span class="lbl">der Signale erreichten auf einer zurückgehaltenen Aufnahme die Ziel-Rekonstruktionsqualität</span></li><li class="stat"><span class="num">100.000+</span><span class="lbl">Videos und Kommentare über die TikTok- und YouTube-APIs erhoben</span></li><li class="stat"><span class="num">10+</span><span class="lbl">betreute Produktivsysteme für einen Telekommunikationsanbieter</span></li></ul>
@@ -71,7 +80,7 @@
 
   <section class="section alt" id="experience">
     <div class="wrap">
-      <h2><span class="idx">02</span>Erfahrung</h2>
+      <h2>Erfahrung</h2>
       <div class="timeline">
       <article class="tl-item">
         <div class="tl-dot" aria-hidden="true"></div>
@@ -139,7 +148,7 @@
 
   <section class="section" id="projects">
     <div class="wrap">
-      <h2><span class="idx">03</span>Projekte</h2>
+      <h2>Projekte</h2>
       <div class="grid two">
         <article class="card project">
           <span class="kicker">Masterarbeit · 2026</span>
@@ -165,7 +174,7 @@
 
   <section class="section alt" id="education">
     <div class="wrap">
-      <h2><span class="idx">04</span>Ausbildung</h2>
+      <h2>Ausbildung</h2>
       <div class="grid two">
         <article class="card edu">
           <span class="date">04/2024 – 10/2026</span>
@@ -185,7 +194,7 @@
 
   <section class="section" id="skills">
     <div class="wrap">
-      <h2><span class="idx">05</span>Kenntnisse</h2>
+      <h2>Kenntnisse</h2>
       <div class="skills"><div class="skill-group"><h3>Programmierung</h3><ul class="chips"><li>Python</li><li>C</li><li>C++</li><li>SQL</li><li>JavaScript</li></ul></div><div class="skill-group"><h3>Machine Learning</h3><ul class="chips"><li>PyTorch</li><li>CUDA</li><li>TensorFlow</li><li>Hugging Face</li><li>Deep Learning</li><li>Computer Vision</li><li>NLP</li><li>Modellevaluation</li><li>Kreuzvalidierung</li></ul></div><div class="skill-group"><h3>Daten</h3><ul class="chips"><li>PostgreSQL</li><li>MongoDB</li><li>HDF5</li><li>Datenpipelines</li><li>pandas</li><li>REST-APIs</li><li>matplotlib</li><li>seaborn</li></ul></div><div class="skill-group"><h3>Signalverarbeitung</h3><ul class="chips"><li>DCT</li><li>FFT</li><li>SNR</li><li>Compressed Sensing</li><li>Bildverarbeitung</li></ul></div><div class="skill-group"><h3>Tools</h3><ul class="chips"><li>Git</li><li>Docker</li><li>pytest</li><li>Linux</li><li>Unix</li><li>Grafana</li><li>Wireshark</li><li>Memory-Profiling</li><li>Agile</li><li>Scrum</li><li>Technische Dokumentation</li></ul></div></div>
       <h3 class="sub">Sprachen</h3>
       <ul class="languages"><li><strong>Türkisch</strong><span>Muttersprache</span></li><li><strong>Englisch</strong><span>C1</span></li><li><strong>Deutsch</strong><span>A2, in Weiterentwicklung</span></li></ul>
@@ -194,7 +203,7 @@
 
   <section class="section contact" id="contact">
     <div class="wrap narrow">
-      <h2><span class="idx">06</span>Kontakt</h2>
+      <h2>Kontakt</h2>
       <p class="lead">Interesse an einer Zusammenarbeit? Schreiben Sie mir gern eine E-Mail oder vernetzen Sie sich mit mir auf LinkedIn.</p>
       <div class="cta center">
         <a class="btn primary" href="mailto:mmt.emre.sahin@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm-1 1 9 7 9-7"/></svg>mmt.emre.sahin@gmail.com</a>
