@@ -145,7 +145,6 @@ nav a:hover { color: var(--ink); background: var(--bg-soft); text-decoration: no
 
 /* cards */
 .grid.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.grid.two > .featured { grid-column: 1 / -1; }
 .card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; transition: border-color .2s, box-shadow .2s; }
 .card:hover { border-color: var(--line-strong); box-shadow: 0 12px 32px -16px rgba(15, 17, 21, .14); }
 .card p { margin: 14px 0 0; }
