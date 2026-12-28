@@ -151,6 +151,7 @@ nav a:hover { color: var(--ink); background: var(--bg-soft); text-decoration: no
 .kicker { font-size: 13.5px; color: var(--muted); font-weight: 500; margin-bottom: 10px; }
 .edu .date { margin-bottom: 10px; }
 .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.project:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .project .chips { margin-top: auto; padding-top: 20px; }
 
 /* skills */
